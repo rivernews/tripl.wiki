@@ -1,0 +1,3 @@
+- [React Native official doc](https://facebook.github.io/react-native/docs/getting-started)
+- [Expo official doc](https://docs.expo.io/versions/latest/)
+- [Writing hooks in React](https://github.com/rivernews/appl-tracky-spa/wiki/How-to-write-React-Hooks-Component)
